@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Nakhon Ratchasima</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Outfit:wght@100..900&family=Young+Serif&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center position-relative">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename">นครราชสีมา</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">หน้าแรก</a></li>
+          <li><a href="province.html">สถานที่ท่องเที่ยว</a></li>
+          <li><a href="credit.html">ผู้จัดทำ</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Blog Hero Section -->
+    <section id="blog-hero" class="blog-hero section">
+
+      <div class="container-fluid p-0" data-aos="fade">
+
+        <div class="blog-hero-slider swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 1000,
+              "effect": "fade",
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": 1,
+              "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
+              }
+            }
+          </script>
+
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="blog-hero-item">
+                <img src="assets/img/blog/01.jpg" alt="Blog Hero Image" class="img-fluid">
+                <div class="blog-hero-content">
+                  <h1>นครราชสีมา</h1>
+                </div>
+              </div>
+            </div><!-- End slide item -->
+
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Blog Hero Section -->
+    <!-- Featured Posts Section -->
+    <section id="featured-posts" class="featured-posts section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">สถานที่น่าเที่ยว</span>
+        <h2>สถานที่น่าเที่ยว</h2>
+        <p>รวม 5 สถานที่ท่องเที่ยวที่น่าสนใจในนครราชสีมา</p>
+      </div><!-- End Section Title -->
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-posts-slider swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 4500
+              },
+              "slidesPerView": 1,
+              "spaceBetween": 40,
+              "centeredSlides": true,
+              "breakpoints": {
+                "768": {
+                  "slidesPerView": 1.5,
+                  "spaceBetween": 30
+                },
+                "1200": {
+                  "slidesPerView": 2.2,
+                  "spaceBetween": 40
+                }
+              },
+              "pagination": {
+                "el": ".swiper-pagination",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="blog-card">
+                <div class="blog-image">
+                  <img src="assets/img/featured/01.jpg" alt="Blog Image" loading="lazy">
+                </div>
+                <span style="padding-left: 30px; padding-top: 20px; font-size: 12px;">ที่มา - BOYTRAVELLERS</span>
+                <div class="blog-content">
+                  <h3><a>อุทยานแห่งชาติเขาใหญ่</a></h3>
+                  <p>อุทยานแห่งชาติเขาใหญ่ มีความสำคัญในระดับโลกและระดับภูมิภาคอาเซียน คือ
+                    เป็นหนึ่งในพื้นที่มรดกโลกทางธรรมชาติ (World Heritage Site) และอุทยานมรดกแห่งอาเซียน (ASEAN Heritage
+                    Park)</p>
+                  <div class="blog-footer">
+                    <a href="/province.html" class="btn-read-more">
+                      <span>Continue Reading</span>
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End slide item -->
+            <div class="swiper-slide">
+              <article class="blog-card">
+                <div class="blog-image">
+                  <img src="assets/img/featured/02.jpg" alt="Blog Image" loading="lazy">
+                </div>
+                <span style="padding-left: 30px; padding-top: 20px; font-size: 12px;">ที่มา - theTripPacker</span>
+                <div class="blog-content">
+                  <h3><a href="/province.html">วัดโนนกุ่ม</a></h3>
+                  <p>วัดโนนกุ่ม ตั้งอยู่ในตำบลโนนกุ่ม อำเภอห้วยแถลง จังหวัดนครราชสีมา
+                    เป็นวัดที่มีความสงบและมีความสำคัญทางด้านศาสนาและวัฒนธรรมของชุมชนท้องถิ่น
+                    วัดแห่งนี้ไม่เพียงแต่เป็นสถานที่สำหรับการทำบุญและปฏิบัติธรรม
+                    แต่ยังมีความงดงามทางสถาปัตยกรรมและธรรมชาติที่รายล้อมอยู่
+                    ซึ่งเหมาะสำหรับการเยี่ยมชมเพื่อความสงบและการพักผ่อนจิตใจ</p>
+                  <div class="blog-footer">
+                    <a href="/province.html" class="btn-read-more">
+                      <span>Continue Reading</span>
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End slide item -->
+            <div class="swiper-slide">
+              <article class="blog-card">
+                <div class="blog-image">
+                  <img src="assets/img/featured/03.jpg" alt="Blog Image" loading="lazy">
+                </div>
+                <span style="padding-left: 30px; padding-top: 20px; font-size: 12px;">ที่มา - Chillpainai</span>
+                <div class="blog-content">
+                  <h3><a href="/province.html">Primo Piazza</a></h3>
+                  <p>Primo Piazza เป็นสถานที่ท่องเที่ยวที่ตั้งอยู่ในอำเภอปากช่อง จังหวัดนครราชสีมา (โคราช)
+                    ซึ่งได้รับแรงบันดาลใจจากบรรยากาศในชนบทของอิตาลี
+                    ทำให้เป็นหนึ่งในสถานที่ท่องเที่ยวที่มีความโดดเด่นและมีเอกลักษณ์เฉพาะตัวในเขาใหญ่
+                    โดยการออกแบบสถาปัตยกรรมและบรรยากาศต่างๆ ให้กลมกลืนกับธรรมชาติและทิวทัศน์ที่สวยงาม</p>
+                  <div class="blog-footer">
+                    <a href="/province.html" class="btn-read-more">
+                      <span>Continue Reading</span>
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End slide item -->
+            <div class="swiper-slide">
+              <article class="blog-card">
+                <div class="blog-image">
+                  <img src="assets/img/featured/04.jpg" alt="Blog Image" loading="lazy">
+                </div>
+                <span style="padding-left: 30px; padding-top: 20px; font-size: 12px;">ที่มา - อีสานร้อยแปด</span>
+                <div class="blog-content">
+                  <h3><a href="/province.html">น้ำผุดธรรมชาติบ้านท่าช้าง</a></h3>
+                  <p>น้ำผุดธรรมชาติบ้านท่าช้าง เป็นแหล่งท่องเที่ยวทางธรรมชาติที่ตั้งอยู่ในอำเภอปากช่อง จังหวัดนครราชสีมา
+                    (โคราช) โดยน้ำผุดที่นี่เป็นน้ำที่ไหลขึ้นจากใต้ดิน ซึ่งมีความใสสะอาดและเย็นสบายตลอดทั้งปี
+                    ทำให้เป็นจุดท่องเที่ยวที่ได้รับความนิยมจากทั้งนักท่องเที่ยวและคนท้องถิ่น</p>
+                  <div class="blog-footer">
+                    <a href="/province.html" class="btn-read-more">
+                      <span>Continue Reading</span>
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End slide item -->
+            <div class="swiper-slide">
+              <article class="blog-card">
+                <div class="blog-image">
+                  <img src="assets/img/featured/05.jpg" alt="Blog Image" loading="lazy">
+                </div>
+                <span style="padding-left: 30px; padding-top: 20px; font-size: 12px;">ที่มา - Travel MThai</span>
+                <div class="blog-content">
+                  <h3><a href="/province.html">อุทยานประวัติศาสตร์พิมาย</a></h3>
+                  <p>อุทยานประวัติศาสตร์พิมาย เต็มไปด้วยประวัติศาสตร์และความสวยงามของโบราณสถานที่น่าสนใจ โดยเฉพาะ
+                    ปราสาทหินพิมาย ที่ตั้งอยู่ภายในอุทยานแห่งนี้
+                    เป็นปราสาทหินขอมที่มีความสำคัญทางประวัติศาสตร์และศิลปกรรม</p>
+                  <div class="blog-footer">
+                    <a href="/province.html" class="btn-read-more">
+                      <span>Continue Reading</span>
+                      <i class="bi bi-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div><!-- End slide item -->
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section><!-- /Featured Posts Section -->
+    <!-- Category Section Section -->
+    <section id="category-section" class="category-section section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">ตราประจำจังหวัด</span>
+        <h2>ตราประจำจังหวัด</h2>
+      </div><!-- End Section Title -->
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <!-- Main Featured Post -->
+        <article class="hero-post" data-aos="zoom-out" data-aos-delay="200">
+          <img src="assets/img/about/SealNakhonRatchasimaNew.png" alt="" loading="lazy"><br>
+          <span style="font-size: 12px;">ที่มา - คําขวัญ</span>
+          <div class="post-content">
+            <h2 class="post-title">
+              <a href="blog-details.html">คำขวัญประจำจังหวัดนครราชสีมา</a>
+            </h2>
+            <p class="post-excerpt">เมืองหญิงกล้า ผ้าไหมดี หมี่โคราช ปราสาทหิน ดินด่านเกวียน</p>
+          </div>
+        </article>
+    </section><!-- /Category Section Section -->
+    <!-- Latest Posts Section -->
+    <section id="latest-posts" class="latest-posts section">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <p>จุดประสงค์ของเว็บไซต์แนะนำจังหวัดนครราชสีมา คือ เพื่อให้ข้อมูลและแนะนำแหล่งท่องเที่ยว วัฒนธรรม อาหาร และสถานที่สำคัญต่าง ๆ ของจังหวัดนครราชสีมา แก่นักท่องเที่ยวและผู้ที่สนใจ เพื่อส่งเสริมการท่องเที่ยวและเผยแพร่ความรู้เกี่ยวกับจังหวัดให้เป็นที่รู้จักมากขึ้น.</p>
+      </div><!-- End Section Title -->
+    </section><!-- /Latest Posts Section -->
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="footer-bottom-content">
+              <p class="mb-0">© <strong>Story</strong>. All rights reserved.</p>
+              <div class="credits">
+                <!-- All the links in the footer should remain intact. -->
+                <!-- You can delete the links only if you've purchased the pro version. -->
+                <!-- Licensing information: https://bootstrapmade.com/license/ -->
+                <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+  <!-- Preloader -->
+  <div id="preloader"></div>
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
